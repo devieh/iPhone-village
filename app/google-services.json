@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "237422273959",
+    "project_id": "iphonevillage-299ec",
+    "storage_bucket": "iphonevillage-299ec.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:237422273959:android:ea5caf5de518a134aa0282",
+        "android_client_info": {
+          "package_name": "com.example.iPhoneVillage"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAco0Icaqa9eoTyihGnL3yE4BvCwKPNXt4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
